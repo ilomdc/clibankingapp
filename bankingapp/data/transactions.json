@@ -1,0 +1,74 @@
+[
+    {
+        "transaction_id": "T0001",
+        "user": "Ginger",
+        "user_id": "U0001",
+        "type": "Deposit",
+        "amount": 500.0,
+        "date": "2026-04-25 19:20:56.152827"
+    },
+    {
+        "transaction_id": "T0002",
+        "user": "Ginger",
+        "user_id": "U0001",
+        "type": "Deposit",
+        "amount": 1000.0,
+        "date": "2026-04-25 19:21:10.313688"
+    },
+    {
+        "transaction_id": "T0003",
+        "user": "Ginger",
+        "user_id": "U0001",
+        "type": "Withdraw",
+        "amount": 70.0,
+        "date": "2026-04-25 19:21:43.723857"
+    },
+    {
+        "transaction_id": "T0004",
+        "user": "Ginger",
+        "user_id": "U0001",
+        "type": "Transfer",
+        "amount": 30.0,
+        "date": "2026-04-25 19:22:25.323628"
+    },
+    {
+        "transaction_id": "T0005",
+        "user": "diana",
+        "user_id": "U0002",
+        "type": "Deposit",
+        "amount": 1000.0,
+        "date": "2026-04-26 18:52:19.577586"
+    },
+    {
+        "transaction_id": "T0006",
+        "user": "diana",
+        "user_id": "U0002",
+        "type": "Withdraw",
+        "amount": 50.0,
+        "date": "2026-04-26 18:52:47.553381"
+    },
+    {
+        "transaction_id": "T0007",
+        "user": "diana",
+        "user_id": "U0002",
+        "type": "Transfer",
+        "amount": 400.0,
+        "date": "2026-04-26 18:53:26.439712"
+    },
+    {
+        "transaction_id": "T0008",
+        "user": "diana",
+        "user_id": "U0002",
+        "type": "Deposit",
+        "amount": 800.0,
+        "date": "2026-04-26 19:24:43.266229"
+    },
+    {
+        "transaction_id": "T0009",
+        "user": "diana",
+        "user_id": "U0002",
+        "type": "Transfer",
+        "amount": 200.0,
+        "date": "2026-04-26 19:27:51.747876"
+    }
+]

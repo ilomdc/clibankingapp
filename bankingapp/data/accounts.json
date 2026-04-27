@@ -1,0 +1,26 @@
+{
+    "Ginger": [
+        {
+            "account_id": "C0001",
+            "account_type": "checking",
+            "balance": 530.0
+        },
+        {
+            "account_id": "S0001",
+            "account_type": "savings",
+            "balance": 900.0
+        }
+    ],
+    "diana": [
+        {
+            "account_id": "C0002",
+            "account_type": "checking",
+            "balance": 1150.0
+        },
+        {
+            "account_id": "S0002",
+            "account_type": "savings",
+            "balance": 600.0
+        }
+    ]
+}
